@@ -1,11 +1,10 @@
-READM# DevelopersHub AI/ML Engineering Internship
+README DevelopersHub AI/ML Engineering Internship
 
-This repository contains the completed tasks for the AI/ML Engineering Internship at DevelopersHub Corporation (Due: 28 April, 2026). The focus of these tasks is applied machine learning, prompt engineering, and fine-tuning.
+This repository contains the completed tasks for the AI/ML Engineering Internship at DevelopersHub Corporation. The focus of these tasks is applied machine learning, prompt engineering, and fine-tuning.
 
 ---
 
 ## Task 4: General Health Query Chatbot (Prompt Engineering)
-**Status:** Completed ✅
 
 * **Task Objective:** Create a chatbot capable of answering general health-related queries using a Large Language Model, enforcing strict safety filters to prevent medical diagnoses or prescriptions.
 * **Dataset Used:** None (Zero-shot Prompt Engineering).
@@ -18,7 +17,6 @@ This repository contains the completed tasks for the AI/ML Engineering Internshi
 ---
 
 ## Task 5: Mental Health Support Chatbot (Fine-Tuned)
-**Status:** Completed ✅
 
 * **Task Objective:** Fine-tune a lightweight LLM to provide empathetic, supportive responses for users experiencing stress and anxiety.
 * **Dataset Used:** `empathetic_dialogues` (Facebook AI). *Note: To accommodate local CPU hardware constraints, the model was fine-tuned on a 500-row subset of the data.*
@@ -35,7 +33,6 @@ This repository contains the completed tasks for the AI/ML Engineering Internshi
 ---
 
 ## Task 6: House Price Prediction
-**Status:** Completed ✅
 
 * **Task Objective:** Predict house prices using property features via Regression models.
 * **Dataset Used:** California Housing Dataset (via Scikit-Learn).
