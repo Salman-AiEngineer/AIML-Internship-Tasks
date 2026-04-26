@@ -35,9 +35,13 @@ This repository contains the completed tasks for the AI/ML Engineering Internshi
 ---
 
 ## Task 6: House Price Prediction
-**Status:** Pending ⏳
+**Status:** Completed ✅
 
 * **Task Objective:** Predict house prices using property features via Regression models.
-* **Dataset Used:** House Price Prediction Dataset (Kaggle).
-* **Models Applied:** Linear Regression / Gradient Boosting (TBD).
-* **Key Results & Findings:** *To be updated upon completion.*
+* **Dataset Used:** California Housing Dataset (via Scikit-Learn).
+* **Model Applied:** Gradient Boosting Regressor.
+* **Technical Implementation:**
+  * **Preprocessing:** Split data (80/20) and applied `StandardScaler` to normalize feature distributions.
+  * **EDA:** Visualized price distributions, feature correlation heatmaps, and geographic price mapping.
+  * **Evaluation:** Model achieved an MAE of 0.3717 and RMSE of 0.5422.
+* **Key Results & Findings:** The model successfully mapped the non-linear relationships between median income, location, and housing prices. The actual vs. predicted visualization demonstrates a strong predictive fit, with the model accurately capturing underlying price trends despite the artificial price cap in the dataset.
