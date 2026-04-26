@@ -18,13 +18,20 @@ This repository contains the completed tasks for the AI/ML Engineering Internshi
 ---
 
 ## Task 5: Mental Health Support Chatbot (Fine-Tuned)
-**Status:** Pending ⏳
+**Status:** Completed ✅
 
-* **Task Objective:** Fine-tune a lightweight LLM to provide empathetic responses for stress and anxiety.
-* **Dataset Used:** EmpatheticDialogues (Facebook AI).
-* **Models Applied:** DistilGPT2 / GPT-Neo (TBD).
-* **Key Results & Findings:** *To be updated upon completion.*
-
+* **Task Objective:** Fine-tune a lightweight LLM to provide empathetic, supportive responses for users experiencing stress and anxiety.
+* **Dataset Used:** `empathetic_dialogues` (Facebook AI). *Note: To accommodate local CPU hardware constraints, the model was fine-tuned on a 500-row subset of the data.*
+* **Model Applied:** `distilgpt2` (approx. 82M parameters).
+* **Technical Implementation & Training:**
+  * **Preprocessing:** Engineered a custom formatting pipeline `("User: [prompt] \n Bot: [utterance]")` and tokenized using `AutoTokenizer` with EOS padding.
+  * **Fine-Tuning:** Utilized the Hugging Face `Trainer` API. 
+  * **Hyperparameters:** `learning_rate=2e-5`, `num_train_epochs=1`, `weight_decay=0.01`, `per_device_train_batch_size=2`.
+  * **Hardware:** Executed locally via CPU fallback (`use_cpu=True`).
+* **User Interface:** Developed a fully functional, ChatGPT-style web interface using **Streamlit**. 
+  * Implemented `@st.cache_resource` for efficient model loading.
+  * Utilized `st.session_state` and `st.chat_message` to maintain and render conversation history.
+* **Key Results:** The model successfully learned the conversation structure (loss decreased from 1.079 to 1.071). While the constrained training time/data limits the linguistic variety of the bot, it successfully executes the end-to-end Hugging Face fine-tuning and deployment pipeline.
 ---
 
 ## Task 6: House Price Prediction
